@@ -19,3 +19,8 @@ k8s/secret.yaml
 k8s/dockerhub-secret.yaml
 kubeconfig
 *.kubeconfig
+
+# Local GitOps encryption keys and decrypted values must never enter git.
+age-key.txt
+*.dec
+*.dec.yaml
