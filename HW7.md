@@ -22,7 +22,7 @@ CI использует `DOCKER_USER`, `DOCKER_PASS`, `GITOPS_TOKEN`, `ARGOCD_AU
 
 `GITOPS_TOKEN` ограничен репозиторием `devops-gitops`: Contents и Pull requests —
 Read and write. Токен Argo CD разрешает только `get` и `sync` приложения
-`default/myapp`. Оба токена выпущены на 30 дней; перед 31 декабря 2026 года их
+`default/myapp` и чтение проекта `default` для CLI. Оба токена выпущены на 30 дней; перед 31 декабря 2026 года их
 нужно заменить в Actions secrets.
 
 ## Кластер и секреты
