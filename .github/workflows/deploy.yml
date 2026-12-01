@@ -136,7 +136,8 @@ jobs:
 
   verify:
     needs: deploy
-    runs-on: ubuntu-latest
+    # Playwright in the lockfile supports Ubuntu 24.04, not the rolling latest image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
